@@ -4,7 +4,7 @@ Bir damla cam şişeye düşüyor, içinde bir galaksi doğuyor ve yıldızlar �
 
 Python, NumPy ve Pygame ile yazılmış 3D bir parçacık animasyonu. Hazır 3D modeli veya görsel kullanılmadı, sahnedeki her şey kodla çizilen noktalardan oluşuyor.
 
-![Şişede Galaksi animasyonu](galaksi.gif)
+![Şişede Galaksi animasyonu](galaksi%20gif.gif)
 
 ## Kurulum
 
